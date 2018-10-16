@@ -8,6 +8,9 @@ https://www.youtube.com/playlist?list=PL-osiE80TeTskrapNbzXhwoFUiLCjGgY7
 
 
 Python tutorials:
+
 https://www.tutorialspoint.com/python/index.htm
+
 https://www.datacamp.com/courses/intro-to-python-for-data-science
+
 [Python Essentials Tutorials](http://nbviewer.ipython.org/gist/manujeevanprakash/e97defef743c4ddefcb1)
